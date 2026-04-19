@@ -1,23 +1,27 @@
 plugins {
-    alias(libs.plugins.android.application)
+    id 'com.android.application'
+    id 'com.google.gms.google-services'   // Plugin de Firebase
 }
 
 android {
     namespace 'com.david.worldapp'
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.david.worldapp"
-        minSdk 36
+        minSdk 34
         targetSdk 36
         versionCode 1
         versionName "1.0"
-
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // Leer email de Nominatim desde local.properties
+        Properties properties = new Properties()
+        if (project.rootProject.file('local.properties').canRead()) {
+            properties.load(project.rootProject.file('local.properties').newDataInputStream())
+        }
+        def nominatimEmail = properties.getProperty('nominatim.email', 'your-email@example.com')
+        buildConfigField "String", "NOMINATIM_EMAIL", "\"${nominatimEmail}\""
     }
 
     buildTypes {
@@ -26,16 +30,52 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
+
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_11
-        targetCompatibility JavaVersion.VERSION_11
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
     }
 }
 
 dependencies {
-    implementation libs.appcompat
-    implementation libs.material
+    // Material Components (necesario para Snackbar y componentes Material)
+    implementation 'com.google.android.material:material:1.9.0'
+    // AndroidX & Material
+    implementation libs.appcompat.v170
+    implementation libs.material.v1120
+    implementation libs.constraintlayout
+    implementation libs.activity
+
+    // Firebase BOM (gestiona versiones automáticamente)
+    implementation platform(libs.firebase.bom.v3310)
+    implementation libs.firebase.auth
+    implementation libs.firebase.firestore
+    implementation libs.firebase.analytics
+
+    // Google Sign-In
+    implementation libs.play.services.auth
+    implementation "androidx.credentials:credentials:1.6.0"
+    implementation "androidx.credentials:credentials-play-services-auth:1.6.0"
+    implementation "com.google.android.libraries.identity.googleid:googleid:1.2.0"
+
+    // Google Maps
+    // Reemplazado Google Maps por osmdroid (mapa libre y gratuito)
+    implementation libs.osmdroid
+    // Fallback explícito por si el catálogo de versiones no se resuelve en el entorno
+    implementation 'org.osmdroid:osmdroid-android:6.1.10'
+    implementation libs.play.services.location
+
+    // Glide (para foto de perfil del usuario)
+    implementation libs.glide
+    // CircleImageView para avatar redondo
+    implementation libs.circleimageview
+
     testImplementation libs.junit
-    androidTestImplementation libs.ext.junit
-    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.junit.v121
+    androidTestImplementation libs.espresso.core.v361
 }

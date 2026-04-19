@@ -1,17 +1,47 @@
 [versions]
-agp = "9.1.0"
+activity = "1.13.0"
+agp = "9.1.1"
+androidxJunit = "1.2.1"
+appcompatVersion = "1.7.0"
+constraintlayout = "2.2.1"
+espressoCoreVersion = "3.6.1"
+firebaseBom = "34.11.0"
+firebaseBomVersion = "33.1.0"
+glide = "5.0.5"
 junit = "4.13.2"
-junitVersion = "1.1.5"
-espressoCore = "3.5.1"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
 appcompat = "1.7.1"
 material = "1.13.0"
+materialVersion = "1.12.0"
+playServicesAuth = "21.5.1"
+playServicesLocation = "21.3.0"
+playServicesMaps = "20.0.0"
 
 [libraries]
+activity = { module = "androidx.activity:activity", version.ref = "activity" }
+appcompat-v170 = { module = "androidx.appcompat:appcompat", version.ref = "appcompatVersion" }
+constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintlayout" }
+espresso-core-v361 = { module = "androidx.test.espresso:espresso-core", version.ref = "espressoCoreVersion" }
+firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
+firebase-auth = { module = "com.google.firebase:firebase-auth" }
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
+firebase-bom-v3310 = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBomVersion" }
+firebase-firestore = { module = "com.google.firebase:firebase-firestore" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
 appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+junit-v121 = { module = "androidx.test.ext:junit", version.ref = "androidxJunit" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+material-v1120 = { module = "com.google.android.material:material", version.ref = "materialVersion" }
+play-services-auth = { module = "com.google.android.gms:play-services-auth", version.ref = "playServicesAuth" }
+play-services-location = { module = "com.google.android.gms:play-services-location", version.ref = "playServicesLocation" }
+play-services-maps = { module = "com.google.android.gms:play-services-maps", version.ref = "playServicesMaps" }
+
+circleimageview = { module = "de.hdodenhof:circleimageview", version = "3.1.0" }
+osmdroid = { module = "org.osmdroid:osmdroid-android", version = "6.1.10" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

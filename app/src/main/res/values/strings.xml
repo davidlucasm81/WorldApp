@@ -1,3 +1,55 @@
 <resources>
     <string name="app_name">WorldApp</string>
+    <string name="title_add_visit">Añadir visita</string>
+    <string name="action_pick_on_map">Seleccionar en el mapa</string>
+    <string name="map_pick_confirm_title">Confirmar ubicación</string>
+    <string name="error_city_country_required">Ciudad y país son obligatorios</string>
+    <string name="error_user_not_authenticated">Usuario no autenticado</string>
+    <string name="msg_coords_selected">Coordenadas seleccionadas</string>
+    <string name="action_saving">Guardando...</string>
+    <string name="msg_obtaining_coordinates">Obteniendo coordenadas (Nominatim)...</string>
+    <string name="msg_visit_saved">Visita guardada</string>
+    <string name="error_saving_visit">Error guardando visita</string>
+    <string name="error_coords_invalid">Coordenadas inválidas</string>
+    <string name="map_pick_instruction">Toca en el mapa para seleccionar ubicación y confirma</string>
+    <string name="map_pick_rev_geocoding">Obteniendo localidad desde servidor...</string>
+    <string name="map_pick_no_locality">No se pudo obtener ciudad/país para esta ubicación</string>
+    <string name="map_pick_locality_found">Localidad encontrada</string>
+    <!-- default_web_client_id: removed (generated at build time from google-services.json by the google-services plugin) -->
+    <!-- UI strings -->
+    <string name="hoy">Hoy</string>
+    <string name="ayer">Ayer</string>
+    <string name="lista">Lista</string>
+    <string name="mapa">Mapa</string>
+    <string name="anadir_visita">Añadir visita</string>
+    <string name="vista_mapa">Vista de mapa</string>
+    <string name="vista_lista_prox">Vista de lista — próximamente</string>
+    <string name="tu_ubicacion">Tu ubicación</string>
+    <string name="lugares_plural">%1$d lugares</string>
+    <string name="lugar_singular">1 lugar</string>
+    <string name="inicio_sesion_cancelado">Inicio de sesión cancelado.</string>
+    <string name="visit_title_placeholder">Título</string>
+    <string name="visit_desc_placeholder">Descripción</string>
+    <string name="lugares">lugares</string>
+    <string name="zero_lugares">0 lugares</string>
+    <string name="mostrar_ruta">Mostrar ruta</string>
+    <!-- Email de contacto para consultas a Nominatim (se gestiona vía BuildConfig) -->
+    <string name="label_city">Ciudad/Pueblo</string>
+    <string name="hint_city">Ej. Barcelona</string>
+    <string name="label_country">País</string>
+    <string name="hint_country">Ej. España</string>
+    <string name="label_extra">Información extra (opcional)</string>
+    <string name="hint_extra">Barrio, zona, punto de interés...</string>
+    <string name="label_latitude">Latitud (opcional)</string>
+    <string name="hint_latitude">Ej. 41.3851</string>
+    <string name="label_longitude">Longitud (opcional)</string>
+    <string name="hint_longitude">Ej. 2.1734</string>
+    <string name="label_rating">Puntuación</string>
+    <string name="rating_0">0 ★☆☆☆☆</string>
+    <string name="label_comment">Comentario (opcional)</string>
+    <string name="hint_comment">Escribe tu experiencia...</string>
+    <string name="label_date">Fecha de la visita</string>
+    <string name="label_time">Hora de la visita</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_saved">Guardar</string>
 </resources>

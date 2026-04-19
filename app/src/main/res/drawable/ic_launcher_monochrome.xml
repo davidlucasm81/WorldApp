@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Versión monocromática del pin para uso en launchers que la requieren -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M54,18c-12.702,0 -23,10.298 -23,23c0,16.36 19.033,38.425 21.042,39.618c0.737,0.598 1.817,0.598 2.554,0C57.967,79.425 77,57.36 77,41C77,28.298 66.702,18 54,18zM54,46c-6.627,0 -12,-5.373 -12,-12s5.373,-12 12,-12 12,5.373 12,12S60.627,46 54,46z" />
+
+</vector>
+
